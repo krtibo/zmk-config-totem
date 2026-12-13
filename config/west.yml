@@ -13,7 +13,7 @@ manifest:
       import: app/west.yml
     - name: zmk-keypeek-layer-notifier
       remote: srwi
-      revision: main
+      revision: master
     - name: zmk-raw-hid
       remote: zzeneg
       revision: main
